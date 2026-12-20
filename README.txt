@@ -1,0 +1,1 @@
+Open Unity and create a scene named Main. Add a plane, a capsule with CharacterController and SonicPlayerController, a second capsule with TailsFollowAI, and a camera with FollowCamera. Assign target references in the Inspector.
